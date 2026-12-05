@@ -62,7 +62,7 @@ Check this page to view some in-game [Screenshots](https://github.com/skyrim-aet
 <a id="installation"></a>
 ![Installation title](https://raw.githubusercontent.com/skyrim-aetherium/Aetherium/refs/heads/main/images/titles/aetherium_title_installation.png)
 ### 🔵 Requirements
-- ⚠️Install [Visual C++ Redistributables 2022](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170)
+- ⚠️ Install [Visual C++ Redistributables 2022](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170)
 - **130GB** of available disk space
   - **230GB** of total disk space for the **Wabbajack** version (16GB for stock game + 130GB for complete Aetherium modlist + 77GB for downloads folder)
   - Wabbajack `\downloads` folder can be deleted after installation to save 77GB

@@ -8,15 +8,15 @@
 
 ## 🔵 1.2.0 - Followers Update
 - Added custom Follower
-  - **Auri** - The Traditional Wood Elf
-  - **Gore** - The Soldier
-  - **Inigo** - The Khajiit Adventurer
-  - **Lucien** - The Scolar
-  - **Val Serano** - The Captain
-  - **Sofia** - The Funny One
-  - **Hoth** - The Old Bounty Hunter
-  - **Throgra Gra-Mugur** - The Orc Adventurer
-  - **Xelzaz** - The Argonian Telvanni
+  - [Auri](https://www.nexusmods.com/skyrimspecialedition/mods/11278) - The Traditional Wood Elf
+  - [Gore](https://www.nexusmods.com/skyrimspecialedition/mods/85298) - The Soldier
+  - [Inigo](https://www.nexusmods.com/skyrimspecialedition/mods/1461) - The Khajiit Adventurer
+  - [Lucien](https://www.nexusmods.com/skyrimspecialedition/mods/48928) - The Scolar
+  - [Val Serano](https://www.nexusmods.com/skyrimspecialedition/mods/103669) - The Captain
+  - [Sofia](https://www.nexusmods.com/skyrimspecialedition/mods/2180) - The Funny One
+  - [Hoth](https://www.nexusmods.com/skyrimspecialedition/mods/16137) - The Old Bounty Hunter
+  - [Throgra Gra-Mugur](https://www.nexusmods.com/skyrimspecialedition/mods/120007) - The Orc Adventurer
+  - [Xelzaz](https://www.nexusmods.com/skyrimspecialedition/mods/62893) - The Argonian Telvanni
 - Check the [F.A.Q](https://github.com/skyrim-aetherium/Aetherium/edit/main/faq.md#-where-are-the-new-followers-) to find them
 
 ✅ **Safe** to update from **1.1.0** - For a clean update, manually save in any of the major city before updating.

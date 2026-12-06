@@ -17,7 +17,7 @@
   - [Hoth](https://www.nexusmods.com/skyrimspecialedition/mods/16137) - The Old Bounty Hunter
   - [Throgra Gra-Mugur](https://www.nexusmods.com/skyrimspecialedition/mods/120007) - The Orc Adventurer
   - [Xelzaz](https://www.nexusmods.com/skyrimspecialedition/mods/62893) - The Argonian Telvanni
-- Check the [F.A.Q](https://github.com/skyrim-aetherium/Aetherium/blob/main/faq.md#-where-are-the-new-followers-) to find them
+- Read the [F.A.Q](https://github.com/skyrim-aetherium/Aetherium/blob/main/faq.md#-where-are-the-new-followers-) to find them
 
 ✅ **Safe** to update from **1.1.0** - For a clean update, manually save in any of the major city before updating.
 

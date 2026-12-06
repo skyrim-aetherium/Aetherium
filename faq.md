@@ -55,6 +55,39 @@ The collection was built and tested **exclusively** on **Skyrim Special Edition*
 Creation Club menu is disable from the main menu by default. To enable it again, reinstall Dear Diary and select the option to keep the CC menu. 
 Remember to check the option for MoreHUD I.E replacer.
 
+### 🔵 Where are the new Followers ?
+<details>
+  <summary>Show Locations</summary>
+
+#### Auri - The Wood Elf Ranger
+  - You can find here at **Auri's Pod**, west of Falkreath.
+
+#### Gore - The Soldier
+  - You can find him at **Peak's Shade**, east of Falkreath.
+
+#### Inigo - The Khajiit Adventurer
+  - You can find him in **Riften jail**.
+
+#### Lucien - The Scolar
+  - You can find him in Falkreath's inn: **Dead Man's Drink**.
+
+#### Val Serano - The Captain
+  - To find him, search for a **message in a bottle** near the entry of **White River Watch** (east of Whiterun).
+
+#### Sofia - The Funny one
+  - You can find her at **Whiterun's Stables**.
+
+#### Hoth - The Old Bounty Hunter
+  - You can find him at Morthal's inn: **Moorside Inn**.
+
+#### Thogra Gra-Mugur - Orc Adventurer
+  - You can find her on the roadside, near **Nightgate Inn** (between Windhelm and Whiterun).
+
+#### Xelzaz - The Argonian Telvanni
+  - You can find him in at the southern** Morrowin Border Gate**, east of **Dayspring Canyon** (north-west of Riften).
+
+</details>
+
 ### 🔵 How to enable nude bodies ?
 
 Nude bodies are disabled by default, if you want to enable them you can reinstall **CBBE** and **Tempered Skins for Males** in Vortex and select your preferred body shapes from the FOMOD installer

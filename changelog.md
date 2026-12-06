@@ -5,6 +5,24 @@
 > - x.**1**.x are **Minor** versions, they **can require** a new game, see details of the specific version
 > - x.x.**1** are **Patch** versions, you can **update at any time** without **any risk**
 
+
+## 🔵 1.2.0 - Followers Update
+- Added custom Follower
+  - **Auri** - The Traditional Wood Elf
+  - **Gore** - The Soldier
+  - **Inigo** - The Khajiit Adventurer
+  - **Lucien** - The Scolar
+  - **Val Serano** - The Captain
+  - **Sofia** - The Funny One
+  - **Hoth** - The Old Bounty Hunter
+  - **Throgra Gra-Mugur** - The Orc Adventurer
+  - **Xelzaz** - The Argonian Telvanni
+- Check the [F.A.Q](https://github.com/skyrim-aetherium/Aetherium/edit/main/faq.md#-where-are-the-new-followers-) to find them
+
+✅ **Safe** to update from **1.1.0** - For a clean update, manually save in any of the major city before updating.
+
+⬇️ Download link: https://build.wabbajack.org/authored_files/download/Skyrim%20Aetherium.wabbajack_b2d9a416-893a-446a-8ff1-9c013c08b9b2
+
 ## 🔵 1.1.0 - ⚠️ Requires new character
 - Added [Apprentice - A Class Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/169288) from Simonrim. This addition will expand character builds possibilities.
   - Updated [Skyrim Aetherium - Synthesis Patch](https://www.nexusmods.com/skyrimspecialedition/mods/186196) to 1.1.0 accordingly.
@@ -14,9 +32,13 @@
 
 ⚠️ **NOT SAFE** to update mid playthrough - this version **requires** a new game. Ongoing playthrough **will** break !!
 
+⬇️ Download link: https://build.wabbajack.org/authored_files/download/Skyrim%20Aetherium.wabbajack_3adef641-a5d4-451f-b9a1-360c3f623efa
+
 ## 🔵 1.0.1 - bugfix
 - Added [Prisoner Cart Opening Fix](https://www.nexusmods.com/skyrimspecialedition/mods/60968) to fix the infamous vanilla start cart going all over the place.
 
 ✅ **Safe** to update at any time (except during the intro)
+
+⬇️ Download link: https://build.wabbajack.org/authored_files/download/Skyrim%20Aetherium.wabbajack_cdd11844-4983-482b-9aab-9b8b552fdcc5
 
 ## 🔵 1.0.0 - Initial Release

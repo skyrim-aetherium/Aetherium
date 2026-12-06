@@ -89,7 +89,7 @@ Follow the dedicated "Installation" chapter at Nexus : https://www.nexusmods.com
 1. Install Skyrim's latest version through **Steam**, in **English**
 2. Launch it once
 3. Download [Wabbajack](https://www.wabbajack.org/) and place it in a dedicated folder (like: `C:\Wabbajack`)
-4. Download [Skyrim Aetherium.wabbajack](https://build.wabbajack.org/authored_files/download/Skyrim%20Aetherium.wabbajack_3adef641-a5d4-451f-b9a1-360c3f623efa)
+4. Download [Skyrim Aetherium.wabbajack](https://build.wabbajack.org/authored_files/download/Skyrim%20Aetherium.wabbajack_b2d9a416-893a-446a-8ff1-9c013c08b9b2)
 5. Run `Skyrim.Aetherium.wabbajack`
 6. Follow the download and installation process
     - If asked "_files that are not part of the modlist will be deleted_", click `Continue`

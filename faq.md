@@ -84,7 +84,7 @@ Remember to check the option for MoreHUD I.E replacer.
   - You can find her on the roadside, near **Nightgate Inn** (between Windhelm and Whiterun).
 
 #### Xelzaz - The Argonian Telvanni
-  - You can find him in at the southern **Morrowin Border Gate**, east of **Dayspring Canyon** (north-west of Riften).
+  - You can find him at the southern **Morrowin Border Gate**, east of **Dayspring Canyon** (north-west of Riften).
 
 </details>
 

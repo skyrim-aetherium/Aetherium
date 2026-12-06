@@ -64,7 +64,7 @@ Check this page to view some in-game [Screenshots](https://github.com/skyrim-aet
 ### 🔵 Requirements
 - ⚠️ Install [Visual C++ Redistributables 2022](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170)
 - **150GB** of available disk space
-  - **240GB** of total disk space for the **Wabbajack** version (16GB for stock game + 130GB for complete Aetherium modlist + 77GB for downloads folder)
+  - **240GB** of total disk space for the **Wabbajack** version (16GB for stock game + 130GB for complete Aetherium modlist + 80GB for downloads folder)
   - Wabbajack `\downloads` folder can be deleted after installation to save 77GB
 - **Skyrim Steam** latest version **1.7.104** in **English**
 
@@ -94,7 +94,7 @@ Follow the dedicated "Installation" chapter at Nexus : https://www.nexusmods.com
 6. Follow the download and installation process
     - If asked "_files that are not part of the modlist will be deleted_", click `Continue`
     - If you own the **Anniversary Edition**, run `ModOrganizer.exe` and enable **all** the optional AE compatibility mods at the bottom of the left pane (once Wabbajack is done installing Aetherium)
-7. Delete everything within `\downloads` to free some disk space (**77GB**)
+7. Delete everything within `\downloads` to free some disk space (**80GB**)
 8. Run `create_aetherium_desktop_shortcut.bat` if you want a dedicated desktop shortcut (Located in the root folder of **Skyrim Aetherium**)
 9. Run **Skyrim Aetherium**
 10. Create a **new** character

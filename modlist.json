@@ -19,13 +19,14 @@
     "force_down": false,
     "links": {
       "$type": "Links, Wabbajack.Lib",
-      "image": "https://raw.githubusercontent.com/skyrim-aetherium/Aetherium/refs/heads/main/images/AetheriumSplash-1920x1080.webp",
+      "image": "https://raw.githubusercontent.com/skyrim-aetherium/Aetherium/main/images/AetheriumSplash-1920x1080.webp",
       "readme": "https://github.com/skyrim-aetherium/Aetherium",
       "download": "https://build.wabbajack.org/authored_files/download/Skyrim%20Aetherium.wabbajack_b2d9a416-893a-446a-8ff1-9c013c08b9b2",
       "machineURL": "SkyrimAetherium",
       "discordURL": "https://discord.gg/HaXuSs8NfF"
     },
     "download_metadata": {
+      "$type": "DownloadMetadata, Wabbajack.Lib",
 	  "Hash":"rxpnZ4Gv0VE=",
 	  "Size":6537552,
 	  "NumberOfArchives":928,

@@ -55,7 +55,7 @@ The collection was built and tested **exclusively** on **Skyrim Special Edition*
 Creation Club menu is disable from the main menu by default. To enable it again, reinstall Dear Diary and select the option to keep the CC menu. 
 Remember to check the option for MoreHUD I.E replacer.
 
-### 🔵 Where are the new Followers ?
+### 🔵 Where are the custom Followers ?
 <details>
   <summary>Show Locations</summary>
 

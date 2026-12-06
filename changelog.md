@@ -11,7 +11,7 @@
   - [Auri](https://www.nexusmods.com/skyrimspecialedition/mods/11278) - The Traditional Wood Elf
   - [Gore](https://www.nexusmods.com/skyrimspecialedition/mods/85298) - The Soldier
   - [Inigo](https://www.nexusmods.com/skyrimspecialedition/mods/1461) - The Khajiit Adventurer
-  - [Lucien](https://www.nexusmods.com/skyrimspecialedition/mods/48928) - The Scolar
+  - [Lucien](https://www.nexusmods.com/skyrimspecialedition/mods/20035) - The Scolar
   - [Val Serano](https://www.nexusmods.com/skyrimspecialedition/mods/103669) - The Captain
   - [Sofia](https://www.nexusmods.com/skyrimspecialedition/mods/2180) - The Funny One
   - [Hoth](https://www.nexusmods.com/skyrimspecialedition/mods/16137) - The Old Bounty Hunter

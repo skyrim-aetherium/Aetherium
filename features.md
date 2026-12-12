@@ -23,7 +23,7 @@
 - **Quickstep dodges** - For you and some roguish NPCs
 - **Rebalanced Stealth** - Realistic AI Detection makes light and noise more decisive
 - **Rebalance of Combat**, stealth, magic, crafting and cooking - everything useful and effective (even wards !)
-- **Spears** - With fully integrated animations, perks compatibility (2 handed swords) and NPC distribution
+- **Spears** - With fully integrated animations, perks compatibility (great axe perks) and NPC distribution
 - **Scrolls & Staff crafting**
 - **New Spells** - Vanilla magic has been improved while staying true to Skyrim's spirit with [Mysticism](https://www.nexusmods.com/skyrimspecialedition/mods/27839) and [Lost Grimoires](https://www.nexusmods.com/skyrimspecialedition/mods/4455)
 - **Ward spells redone** - Rebalanced cost and effectiveness + wards now block melee attacks and arrows 

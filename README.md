@@ -72,11 +72,8 @@ Check this page to view some in-game [Screenshots](https://github.com/skyrim-aet
 The collection was built and tested **exclusively** on **Skyrim Special Edition**. Optional mods are included to provide compatibility with Creation Club content introduced by the Anniversary Edition, but these have not been tested.
 > ℹ️ The worst you can expect when using Skyrim AE with CC content enabled is **minor inconsistencies** or visual glitches affecting Creation Club content **only**.
 
-#### ⚠️ Version disclaimer
+#### 💡 Game Version
 Skyrim Aetherium is build for version **1.6.1170** and works out of the box with the latest Steam version (**1.7.104**) thanks to [Skyrim Runtime Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/189855). Version 1.6.1170 is compatible if you disable Skyrim Runtime Swapper.
-
-Version **1.6.1170** should work if you disable **Skyrim Runtime Swapper** (untested)
-
 
 The collection won't work for any older version.
     

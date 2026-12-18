@@ -135,6 +135,7 @@ Skyrim Aetherium was built for optimal balance around the following hardware set
 The game is a bit different from vanilla, here is the main things you should know before starting a new game:
 - 🔵 [**Alternate start**](https://www.nexusmods.com/skyrimspecialedition/mods/272) provides new ways to start your journey while preserving the original beginning. Visit **Helgen** to start the main quest if you started elsewhere
 - 🔵 [**Why I Came to Skyrim**](https://www.nexusmods.com/skyrimspecialedition/mods/167166) provides optional starting quests to add more flavor to your character. Read the **Book of Origin** in the starting cell to choose your backstory.
+- 🔵 [**Apprentice**](https://www.nexusmods.com/skyrimspecialedition/mods/169288) adds **classes** and **traits** to character creation for more build possibilities and more flexibility in race choice.
 - 🔵 [**Experience**](https://www.nexusmods.com/skyrimspecialedition/mods/17751) makes skill leveling and character leveling independent. You will earn character XP through exploration, quests and by killing things. It allows more build freedom and depth by removing the need to grind skills you have no interest in, allowing more authentic character builds
 - 🔵 [**Blade & Blunt**](https://www.nexusmods.com/skyrimspecialedition/mods/34549) adds more more depth to combat by introducing meaningful stamina management, attacks of opportunity, timed blocks and injury system. (You can find more details on the mod's page)
 - 🔵 [**Stances NG**](https://www.nexusmods.com/skyrimspecialedition/mods/117986) introduces 4 new combat stances to add more possibilities to melee combat
@@ -152,7 +153,7 @@ The game is a bit different from vanilla, here is the main things you should kno
 - 🔵 [**Skyrim Reputation**](https://www.nexusmods.com/skyrimspecialedition/mods/22374) introduces a reputation mechanic to make everyone consider you as the hero or villain you are, without it interfering with your gameplay
 - 🔵 [**C.O.I.N**](https://www.nexusmods.com/skyrimspecialedition/mods/51439) adds new currencies you can find in dungeons. You can exchange them to Septims from any merchant
 
-ℹ️ Several new key bindings have been added to the game, reading [Key Bindings](#key-bindings) below is **highly** suggested
+> 💡 Several new key bindings have been added to the game, reading [Key Bindings](#key-bindings) below is **highly** suggested
 
 ### ☠️ Game Difficulty
 
@@ -194,7 +195,7 @@ However, balance and difficulty are subjective: this is why I made a guide in th
 ## 🔵 Key Bindings
 Several mods of the collection adds new key binding. Here are below the default configuration and how to change them to your liking.
 
-ℹ️ If you wish to change hotkeys within config files, use this inputs list : [**https://ck.uesp.net/wiki/Input\_Script#DXScanCodes**](https://ck.uesp.net/wiki/Input_Script#DXScanCodes)
+> ℹ️ If you wish to change hotkeys within config files, use this inputs list : [**https://ck.uesp.net/wiki/Input\_Script#DXScanCodes**](https://ck.uesp.net/wiki/Input_Script#DXScanCodes)
 
 <details><summary>⌨️ Keyboard</summary>
     
